@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mayank Yadav | Developer Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="navbar">
+    <a class="logo" href="#home">MY<span>.</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
+    <nav id="navLinks">
+      <a href="#home">Home</a><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a>
+    </nav>
+  </header>
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-text">
+        <p class="tag">HELLO, I'M</p>
+        <h1>Mayank Yadav</h1>
+        <h2>Full Stack <span>Developer</span></h2>
+        <p class="lead">I build responsive websites and web applications with clean design and useful functionality.</p>
+        <div class="hero-actions"><a class="btn primary" href="#projects">View Projects</a><a class="btn secondary" href="#contact">Contact Me</a></div>
+      </div>
+      <div class="hero-art" aria-label="Decorative code illustration">
+        <div class="code-card"><div class="dots"><i></i><i></i><i></i></div><pre><span>const</span> developer = {
+  name: <b>"Mayank"</b>,
+  role: <b>"Full Stack"</b>,
+  passion: <b>"Building web apps"</b>
+};
+
+<span>console</span>.log(developer);</pre></div>
+      </div>
+    </section>
+    <section class="section" id="about">
+      <div class="section-heading"><p class="tag">WHO I AM</p><h2>About <span>Me</span></h2></div>
+      <div class="about-card"><p>I'm a BCA student and aspiring Full Stack Developer interested in creating modern, responsive and user-friendly web experiences. I enjoy learning new technologies, solving problems and turning ideas into practical projects.</p><p>Currently developing my skills in frontend and backend web development, with a focus on JavaScript and the MERN stack.</p></div>
+    </section>
+    <section class="section" id="skills">
+      <div class="section-heading"><p class="tag">WHAT I WORK WITH</p><h2>My <span>Skills</span></h2></div>
+      <div class="skills-grid">
+        <div class="skill"><strong>HTML5</strong><small>Structure & accessibility</small></div>
+        <div class="skill"><strong>CSS3</strong><small>Responsive styling</small></div>
+        <div class="skill"><strong>JavaScript</strong><small>Interactive features</small></div>
+        <div class="skill"><strong>React</strong><small>Frontend development</small></div>
+        <div class="skill"><strong>Node.js</strong><small>Server-side basics</small></div>
+        <div class="skill"><strong>MongoDB</strong><small>Database basics</small></div>
+      </div>
+    </section>
+    <section class="section" id="projects">
+      <div class="section-heading"><p class="tag">SELECTED WORK</p><h2>Featured <span>Projects</span></h2></div>
+      <div class="projects-grid">
+        <article class="project-card"><div class="project-icon">🛍️</div><h3>ShopSphere</h3><p>A full-stack shopping platform concept with product browsing, cart, authentication and personalized recommendations.</p><div class="tech"><span>React</span><span>Node.js</span><span>MongoDB</span></div></article>
+        <article class="project-card"><div class="project-icon">🖼️</div><h3>Image Gallery</h3><p>A responsive gallery with category filters, hover effects, and an image lightbox with navigation.</p><div class="tech"><span>HTML</span><span>CSS</span><span>JavaScript</span></div></article>
+        <article class="project-card"><div class="project-icon">📝</div><h3>Blog Platform</h3><p>A blog web app concept with responsive layouts and post management features.</p><div class="tech"><span>React</span><span>Express</span><span>MongoDB</span></div></article>
+      </div>
+    </section>
+    <section class="section contact-section" id="contact">
+      <div class="section-heading"><p class="tag">LET'S CONNECT</p><h2>Contact <span>Me</span></h2></div>
+      <p>Have an opportunity or project idea? Feel free to reach out.</p>
+      <div class="contact-links"><a href="mailto:mayank@example.com">Email Me</a><a href="https://github.com/" target="_blank" rel="noopener">GitHub</a><a href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn</a></div>
+      <p class="small-note">Replace the sample email and social links with your actual profiles.</p>
+    </section>
+  </main>
+  <footer>© <span id="year"></span> Mayank Yadav · Built with HTML, CSS & JavaScript</footer>
+  <script src="script.js"></script>
+</body>
+</html>
